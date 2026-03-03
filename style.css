@@ -1,0 +1,20 @@
+.hero{
+    background-image: url(images/img-salon.jfif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 90vh;
+}
+.hero {
+    color: white;
+    text-align: center;
+    padding-top: 20%; 
+}
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+.hero p {
+    font-size: 1.5em;
+    color: white;
+}
